@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Internships — Fynally.io</title>
+
+  <script>tailwind = { config: { darkMode: 'class' } };</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="assets/css/style.css">
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+
+</head>
+<body data-page="internships" class="min-h-screen flex flex-col text-gray-800 dark:text-slate-100">
+
+  <a href="#main" class="sr-only focus:not-sr-only absolute left-2 top-2 bg-yellow-400 text-black px-3 py-2 rounded">Skip to content</a>
+
+  <!-- Header / Nav -->
+<header class="bg-gradient-to-r from-blue-700 to-indigo-600 dark:from-indigo-700 dark:to-violet-700 text-white shadow-lg">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between p-4" role="navigation" aria-label="Primary">
+    
+    <!-- Home Icon -->
+    <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold tracking-wide" aria-label="Fynally.io Home">
+      <!-- Lucide Home Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" 
+           class="w-6 h-6 text-yellow-300" 
+           fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" 
+              d="M3 12l2-2m0 0l7-7 7 7m-9 2v7m0 0H5a2 2 0 01-2-2v-5m9 7h4a2 2 0 002-2v-5m0 0l2 2m-2-2V9"/>
+      </svg>
+      Fynally.io
+    </a>
+
+    <ul class="hidden md:flex gap-6 font-medium" role="menubar" aria-label="Main sections">
+      <li role="none"><a role="menuitem" href="student.html" class="hover:text-yellow-300 transition">Student</a></li>
+      <li role="none"><a role="menuitem" href="learning.html" class="hover:text-yellow-300 transition">Learning</a></li>
+      <li role="none"><a role="menuitem" href="internship.html" class="hover:text-yellow-300 transition">Internships</a></li>
+      <li role="none"><a role="menuitem" href="employment.html" class="hover:text-yellow-300 transition">Employment</a></li>
+    </ul>
+
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" class="ml-4 rounded-full px-4 py-2 bg-white/20 hover:bg-white/30 transition"
+            aria-pressed="false" aria-label="Toggle dark mode">
+      🌗 Theme
+    </button>
+  </nav>
+</header>
+
+
+<!-- Hero -->
+<section class="hero text-center py-16 px-6 shadow-md">
+  <h1 class="text-5xl font-extrabold mb-4 motion-safe:animate-bounce">
+    🎓 Student Resources
+  </h1>
+  <p class="text-lg opacity-90">Find notes, guides, and tools to excel in your studies.</p>
+</section>
+
+
+  <main id="main" class="flex-1">
+    <section class="max-w-6xl mx-auto py-16 px-6">
+      <h1 class="text-4xl font-bold mb-10 text-center text-indigo-700 dark:text-indigo-300">💼 Internship Opportunities</h1>
+
+      <div id="internship-list" class="grid md:grid-cols-2 gap-8">
+        <!-- Populated by script.js via JSONPlaceholder users -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Import Lucide Icons (add in <head>) -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<footer class="site-footer">
+  <div class="footer-container max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-8">
+    
+    <!-- Logo & About -->
+    <div>
+      <h2 class="footer-title">Fynally.io</h2>
+      <p class="footer-text">
+        Empowering students, learners, and professionals to achieve their 
+        career goals through learning, internships, and employment.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="footer-heading">Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="student.html">🎓 Student</a></li>
+        <li><a href="learning.html">📖 Learning</a></li>
+        <li><a href="internship.html">💼 Internships</a></li>
+        <li><a href="employment.html">👔 Employment</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact & Social -->
+    <div>
+      <h3 class="footer-heading">Get in Touch</h3>
+      <p class="footer-text">📧 support@fynally.io</p>
+      <div class="footer-social">
+        <a href="#" class="icon-hover" aria-label="Website">
+          <i data-lucide="globe"></i>
+        </a>
+        <a href="#" class="icon-hover" aria-label="Twitter">
+          <i data-lucide="twitter"></i>
+        </a>
+        <a href="#" class="icon-hover" aria-label="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="#" class="icon-hover" aria-label="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Fynally.io — All Rights Reserved
+  </div>
+</footer>
+
+<!-- Init Lucide (before </body>) -->
+<script>
+  lucide.createIcons();
+</script>
+
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
